@@ -1,0 +1,6 @@
+data/raw/
+data/processed/
+experiments/
+__pycache__/
+*.pt
+.DS_Store
